@@ -7,6 +7,7 @@
 
 [functions]
   node_bundler = "esbuild"
+  included_files = ["netlify/database/migrations/**"]
 
 # SPA fallback: admin and visitor routes are client-side. API paths are served by functions (config.path) first.
 [[redirects]]
